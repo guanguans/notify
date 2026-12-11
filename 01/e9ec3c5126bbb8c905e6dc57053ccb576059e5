@@ -1,0 +1,16 @@
+composer.json
+  h_f374ed0b3ee0f5 92-97,99,102-103,112,117,122,126,128,131-132,139-142
+vendor-bin/common/composer.json
+  h_f374ed0b3ee0f5 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "01e9ec3c5126bbb8c905e6dc57053ccb576059e5",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  }
+}
