@@ -8,6 +8,19 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 
+<a name="5.3.1"></a>
+## [5.3.1] - 2026-12-12
+### ✨ Features
+- **ServerChan:** Add ServerChan Max support and fix SC3 endpoint routing ([3517c40](https://github.com/guanguans/notify/commit/3517c40))
+
+### 💅 Code Refactorings
+- apply rector ([fd54550](https://github.com/guanguans/notify/commit/fd54550))
+- **Utils:** Improve agent filtering logic ([3466806](https://github.com/guanguans/notify/commit/3466806))
+
+### 📦 Builds
+- **deps:** update ergebnis/composer-normalize and other dependencies ([20c9cb1](https://github.com/guanguans/notify/commit/20c9cb1))
+
+
 <a name="5.3.0"></a>
 ## [5.3.0] - 2026-09-24
 ### 💅 Code Refactorings
@@ -1652,7 +1665,8 @@ All notable changes to this project will be documented in this file.
 - Finish tests ([32e3c74](https://github.com/guanguans/notify/commit/32e3c74))
 
 
-[Unreleased]: https://github.com/guanguans/notify/compare/5.3.0...HEAD
+[Unreleased]: https://github.com/guanguans/notify/compare/5.3.1...HEAD
+[5.3.1]: https://github.com/guanguans/notify/compare/5.3.0...5.3.1
 [5.3.0]: https://github.com/guanguans/notify/compare/5.2.2...5.3.0
 [5.2.2]: https://github.com/guanguans/notify/compare/5.2.1...5.2.2
 [5.2.1]: https://github.com/guanguans/notify/compare/5.2.0...5.2.1
