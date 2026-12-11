@@ -1,0 +1,48 @@
+vendor-bin/common/composer.json
+  h_f374ed0b3ee0f5 4
+src/Foundation/Rectors/AddSensitiveParameterAttributeRector.php
+  s_cb815c37db5e0a::t_14658021ae47af 58-61
+  s_cb815c37db5e0a::t_a5c4adf9a666d0 54-56
+  s_cb815c37db5e0a::t_16ec0406cd3f4d 57,62
+  h_f374ed0b3ee0f5 52-53
+  h_f374ed0b3ee0f5 77
+phpstan.neon.dist
+  h_f374ed0b3ee0f5 75-76,79-94,100-109,114-116,204,223
+  s_cb815c37db5e0a::t_ac05ae39d4f207 219-222,224
+  s_cb815c37db5e0a::t_a4a83bab4ffbe8 225
+  s_cb815c37db5e0a::t_a490fba0454b24 218
+  s_cb815c37db5e0a::t_3e047ed2737c2a 201
+rector.dist.php
+  s_cb815c37db5e0a::t_79c632b30fa36c 65
+  s_cb815c37db5e0a::t_3c44276239a7ad 63
+  h_f374ed0b3ee0f5 26,41,69-71,77-84,129,151-152
+  s_cb815c37db5e0a::t_278baac50d1274 64
+src/ServerChan/Authenticator.php
+  h_f374ed0b3ee0f5 31,42,50
+  s_cb815c37db5e0a::t_cc3c187101ba6a 28
+src/Foundation/Concerns/HasHttpClient.php
+  h_f374ed0b3ee0f5 48
+composer.json
+  h_f374ed0b3ee0f5 92-97,99,102-103,112,117,122,126,128,131-132,139-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7d351af2f1ad64aad7924d937c9d56b2ce490c34",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_cb815c37db5e0a": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1796997351212",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
