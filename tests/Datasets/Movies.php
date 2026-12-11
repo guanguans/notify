@@ -7,6 +7,7 @@
 /** @noinspection PhpUndefinedClassInspection */
 /** @noinspection PhpUnhandledExceptionInspection */
 /** @noinspection PhpVoidFunctionResultUsedInspection */
+/** @noinspection SqlResolve */
 /** @noinspection StaticClosureCanBeUsedInspection */
 declare(strict_types=1);
 
@@ -20,14 +21,14 @@ declare(strict_types=1);
  */
 
 dataset('movies', [
-    '肖申克的救赎',
-    '美丽人生',
-    '阿甘正传',
-    '这个杀手不太冷',
-    '千与千寻',
-    '海上钢琴师',
-    '放牛班的春天',
     '三傻大闹宝莱坞',
+    '千与千寻',
     '少年派的奇幻漂流',
     '当幸福来敲门',
+    '放牛班的春天',
+    '海上钢琴师',
+    '美丽人生',
+    '肖申克的救赎',
+    '这个杀手不太冷',
+    '阿甘正传',
 ]);

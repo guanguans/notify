@@ -104,7 +104,10 @@ class Utils
 
             if (
                 isset($value['name'], $value['contents'])
-                && [] === array_diff(array_keys($value), ['name', 'contents', 'headers', 'filename'])
+                && [] === array_diff(
+                    array_keys($value),
+                    [/** @see SortListItemOfSameScalarTypeRector */ 'name', 'contents', 'headers', 'filename']
+                )
             ) {
                 return [$value];
             }

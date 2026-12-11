@@ -22,8 +22,6 @@ use Guanguans\Notify\Foundation\Rectors\MessageRector;
 use Guanguans\PhpCsFixerCustomFixers\Support\Utils;
 use Guanguans\RectorRules\Rector\Array_\SortListItemOfSameScalarTypeRector;
 use Guanguans\RectorRules\Rector\ClassLike\RemoveAnnotationRector;
-use Guanguans\RectorRules\Rector\File\AddNoinspectionDocblockToFileFirstStmtRector;
-use Guanguans\RectorRules\Rector\File\SortFileFirstStmtDocblockRector;
 use Guanguans\RectorRules\Rector\Scalar\ScalarValueToConstFetchOfResponseRector;
 use Guanguans\RectorRules\Rector\Scalar\ScalarValueToConstFetchRector;
 use Guanguans\RectorRules\Rector\String_\StringToClassConstantRector;
@@ -54,13 +52,7 @@ return RectorConfig::configure()
     ->withPaths([...Utils::defaultRootDirectories(), ...Utils::defaultRootFiles()])
     ->withSkip(['*/Fixtures/*'])
     ->withSkip([
-        AddNoinspectionDocblockToFileFirstStmtRector::class,
-        SortAssociativeArrayByKeyRector::class,
-        SortFileFirstStmtDocblockRector::class,
         ScalarValueToConstFetchOfResponseRector::class,
-        MessageRector::class,
-        SortListItemOfSameScalarTypeRector::class,
-        RemoveAnnotationRector::class,
 
         /** @see SortListItemOfSameScalarTypeRector */
         LogicalToBooleanRector::class,
@@ -75,6 +67,12 @@ return RectorConfig::configure()
         // NameImportingPostRector::class => [
         //     __DIR__.'/src/Foundation/Rectors/HasHttpClientDocCommentRector.php',
         // ],
+        RemoveAnnotationRector::class => [
+            __DIR__.'/src/Foundation/Exceptions/RequestException.php',
+        ],
+        RemoveExtraParametersRector::class => [
+            __DIR__.'/src/Foundation/Exceptions/RequestException.php',
+        ],
         // RemoveTraitUseRector::class => [
         //     __DIR__.'/src/Foundation/Message.php',
         // ],
@@ -84,21 +82,23 @@ return RectorConfig::configure()
             __DIR__.'/composer-bump',
             __FILE__,
         ],
-        RemoveExtraParametersRector::class => [
-            __DIR__.'/src/Foundation/Exceptions/RequestException.php',
+        SortAssociativeArrayByKeyRector::class => [
+            /** @see vendor/rector/rector/src/PostRector/Rector/ */
+            __DIR__.'/benchmarks/',
+            __DIR__.'/src/',
+            __DIR__.'/tests/',
         ],
-        // SortAssociativeArrayByKeyRector::class => [
-        //     /** @see vendor/rector/rector/src/PostRector/Rector/ */
-        //     __DIR__.'/benchmarks/',
-        //     __DIR__.'/src/',
-        //     __DIR__.'/tests/',
-        // ],
+        SortListItemOfSameScalarTypeRector::class => [
+            __DIR__.'/src/*/Messages/*Message.php',
+            __DIR__.'/tests/*/ClientTest.php',
+            __DIR__.'/tests/Foundation/Concerns/HasOptionsTest.php',
+        ],
         StringToClassConstantRector::class => [
             __DIR__.'/benchmarks/',
+            __DIR__.'/composer-bump',
             __DIR__.'/src/*/Messages/*.php',
             __DIR__.'/src/Foundation/Support/Utils.php',
             __DIR__.'/tests/',
-            __DIR__.'/composer-bump',
         ],
     ])
     ->withCache(__DIR__.'/.build/rector/')

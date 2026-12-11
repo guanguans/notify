@@ -1,5 +1,6 @@
 <?php
 
+/** @noinspection PhpMultipleClassDeclarationsInspection */
 /** @noinspection PhpInternalEntityUsedInspection */
 declare(strict_types=1);
 
@@ -90,9 +91,9 @@ final class HasHttpClientDocCommentRector extends AbstractRector
             ->filter(static fn (\ReflectionMethod $reflectionMethod): bool => !str($reflectionMethod->getName())->is([
                 '__*',
                 'create',
+                'getConfig',
                 'hasHandler',
                 'resolve',
-                'getConfig',
             ]))
             ->each(fn (\ReflectionMethod $reflectionMethod) => $phpDocInfo->addPhpDocTagNode(
                 $this->createHandlerStackMethodPhpDocTagNode($reflectionMethod)

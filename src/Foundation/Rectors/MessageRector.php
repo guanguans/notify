@@ -1,5 +1,6 @@
 <?php
 
+/** @noinspection PhpMultipleClassDeclarationsInspection */
 declare(strict_types=1);
 
 /**
@@ -320,7 +321,7 @@ final class MessageRector extends AbstractRector
                         'boolean' => 'bool',
                         'integer', 'long' => 'int',
                         'double', 'real' => 'float',
-                        'numeric' => ['int', 'float'],
+                        'numeric' => ['float', 'int'],
                         'scalar', 'resource' => 'mixed',
                         'countable' => '\\'.\Countable::class,
                         default => $type,
@@ -340,6 +341,7 @@ final class MessageRector extends AbstractRector
             }
 
             $sortRules = [
+                /** @see SortListItemOfSameScalarTypeRector */
                 'defaults', 'required', 'defined', 'ignoreUndefined', 'deprecated',
                 'allowedValues', 'allowedTypes', 'infos', 'options',
             ];
