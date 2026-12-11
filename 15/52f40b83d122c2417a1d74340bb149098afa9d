@@ -1,0 +1,22 @@
+tests/Foundation/ClientTest.php
+  h_f374ed0b3ee0f5 6
+tests/Foundation/Concerns/HasOptionsTest.php
+  h_f374ed0b3ee0f5 5
+tests/Pest.php
+  h_f374ed0b3ee0f5 6,9
+tests/TestCase.php
+  h_f374ed0b3ee0f5 6
+tests/ZohoCliq/ClientTest.php
+  h_f374ed0b3ee0f5 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1552f40b83d122c2417a1d74340bb149098afa9d",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  }
+}
