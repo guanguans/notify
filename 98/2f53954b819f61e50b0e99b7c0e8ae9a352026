@@ -1,0 +1,54 @@
+src/Foundation/Concerns/HasHttpClient.php
+  h_f374ed0b3ee0f5 48
+.gitleaksignore
+  s_cb815c37db5e0a::t_6654c592f97f2d 2-13,22-23,32,35
+composer.json
+  h_f374ed0b3ee0f5 92-97,99,102-103,112,117,122,126,128,131-132,139-142
+rector.dist.php
+  s_cb815c37db5e0a::t_3c44276239a7ad 63
+  s_cb815c37db5e0a::t_79c632b30fa36c 65
+  h_f374ed0b3ee0f5 26,41,69-71,77-84,129,151-152
+  s_cb815c37db5e0a::t_278baac50d1274 64
+phpstan.neon.dist
+  h_f374ed0b3ee0f5 75-76,79-94,100-109,114-116,204,223
+  s_cb815c37db5e0a::t_a4a83bab4ffbe8 225
+  s_cb815c37db5e0a::t_ac05ae39d4f207 219-222,224
+  s_cb815c37db5e0a::t_3e047ed2737c2a 201
+  s_cb815c37db5e0a::t_a490fba0454b24 218
+src/Foundation/Support/ComposerScripts.php
+  h_f374ed0b3ee0f5 181
+  s_cb815c37db5e0a::t_766dfde21bb8a9 175
+  s_cb815c37db5e0a::t_74a15537b02aab 180
+src/Foundation/Rectors/AddSensitiveParameterAttributeRector.php
+  s_cb815c37db5e0a::t_a5c4adf9a666d0 54-56
+  h_f374ed0b3ee0f5 52-53
+  s_cb815c37db5e0a::t_16ec0406cd3f4d 57,62
+  s_cb815c37db5e0a::t_14658021ae47af 58-61
+  h_f374ed0b3ee0f5 77
+vendor-bin/common/composer.json
+  h_f374ed0b3ee0f5 4
+src/ServerChan/Authenticator.php
+  h_f374ed0b3ee0f5 31,42,50
+  s_cb815c37db5e0a::t_cc3c187101ba6a 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "982f53954b819f61e50b0e99b7c0e8ae9a352026",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_cb815c37db5e0a": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1796997351212",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
