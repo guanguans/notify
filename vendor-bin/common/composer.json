@@ -1,7 +1,7 @@
 {
     "require-dev": {
         "php": ">=8.2",
-        "ergebnis/composer-normalize": "^2.53",
+        "ergebnis/composer-normalize": "^2.59",
         "symplify/rule-doc-generator": "^12.2"
     },
     "suggest": {

@@ -25,12 +25,10 @@ class Authenticator extends OptionsAuthenticator
         #[\SensitiveParameter]
         string $key
     ) {
-        parent::__construct([
-            'base_uri' => self::resolveBaseUri($key),
-        ]);
+        parent::__construct(['base_uri' => $this->resolveBaseUri($key)]);
     }
 
-    private static function resolveBaseUri(
+    private function resolveBaseUri(
         #[\SensitiveParameter]
         string $key
     ): string {
@@ -41,7 +39,7 @@ class Authenticator extends OptionsAuthenticator
                 throw new InvalidArgumentException('Invalid ServerChan Max sendkey format.');
             }
 
-            return "https://{$matches[1]}.max.ft07.com/$key.send";
+            return "https://$matches[1].max.ft07.com/$key.send";
         }
 
         if (str_starts_with($key, 'sctp')) {
@@ -49,7 +47,7 @@ class Authenticator extends OptionsAuthenticator
                 throw new InvalidArgumentException('Invalid ServerChan 3 sendkey format.');
             }
 
-            return "https://{$matches[1]}.push.ft07.com/send/$key.send";
+            return "https://$matches[1].push.ft07.com/send/$key.send";
         }
 
         return "https://sctapi.ftqq.com/$key.send";

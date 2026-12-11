@@ -45,6 +45,7 @@ use function Guanguans\Notify\Foundation\Support\tap;
  * @method \Guanguans\Notify\Foundation\Client certType(string $certType)
  * @method \Guanguans\Notify\Foundation\Client connectTimeout(float|int $connectTimeout)
  * @method \Guanguans\Notify\Foundation\Client cookies(false|\GuzzleHttp\Cookie\CookieJarInterface $cookies)
+ * @method \Guanguans\Notify\Foundation\Client cryptoGroups(array<int|string, string> $cryptoGroups)
  * @method \Guanguans\Notify\Foundation\Client cryptoMethod(int $cryptoMethod)
  * @method \Guanguans\Notify\Foundation\Client cryptoMethodMax(int $cryptoMethodMax)
  * @method \Guanguans\Notify\Foundation\Client curl(array $curl)

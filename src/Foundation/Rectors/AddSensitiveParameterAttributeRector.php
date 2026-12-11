@@ -15,9 +15,9 @@ namespace Guanguans\Notify\Foundation\Rectors;
 
 use Guanguans\Notify\Foundation\Contracts\Authenticator;
 use Guanguans\RectorRules\Rector\AbstractProxyRector;
+use Guanguans\RectorRules\Rector\Param\AddSensitiveParameterAttributeRector as OriginalAddSensitiveParameterAttributeRector;
 use PhpParser\Node;
 use PhpParser\Node\Param;
-use Rector\Php82\Rector\Param\AddSensitiveParameterAttributeRector as OriginalAddSensitiveParameterAttributeRector;
 use Rector\PHPStan\ScopeFetcher;
 
 /**
@@ -49,7 +49,17 @@ final class AddSensitiveParameterAttributeRector extends AbstractProxyRector
             return null;
         }
 
-        $this->makeProxyRector()->configure([
+        return parent::rawRefactor($node);
+    }
+
+    protected function proxyRectorClass(): string
+    {
+        return OriginalAddSensitiveParameterAttributeRector::class;
+    }
+
+    protected function configuration(): array
+    {
+        return [
             OriginalAddSensitiveParameterAttributeRector::SENSITIVE_PARAMETERS => [
                 'accessToken',
                 'apiKey',
@@ -64,13 +74,6 @@ final class AddSensitiveParameterAttributeRector extends AbstractProxyRector
                 'usernameOrToken',
                 'webHook',
             ],
-        ]);
-
-        return parent::rawRefactor($node);
-    }
-
-    protected function proxyRectorClass(): string
-    {
-        return OriginalAddSensitiveParameterAttributeRector::class;
+        ];
     }
 }

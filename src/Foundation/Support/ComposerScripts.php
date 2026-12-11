@@ -172,12 +172,13 @@ final class ComposerScripts
                 'gitleaks:generate-baseline',
                 '--ansi',
                 '-v',
-            ]))->mustRun(static fn (string $_, string $buffer) => $event->getIO()->writeRaw($buffer));
+            ]))->run(static fn (string $_, string $buffer) => $event->getIO()->writeRaw($buffer));
         }
 
         collect(json_decode(file_get_contents($file), true, 512, \JSON_THROW_ON_ERROR))
             ->pluck('Fingerprint')
-            ->each(static fn (string $fingerprint) => $event->getIO()->info($fingerprint));
+            ->each(static fn (string $fingerprint) => $event->getIO()->info($fingerprint))
+            ->tap(static fn (): bool => unlink($file));
 
         $event->getIO()->info('');
         $event->getIO()->info('No errors');
