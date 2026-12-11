@@ -1,0 +1,81 @@
+rector.dist.php
+  s_cb815c37db5e0a::t_7aa614398b11e9 63
+  s_cb815c37db5e0a::t_b27ef3d62da9a0 59
+  s_cb815c37db5e0a::t_c52f0acaaddcc3 60
+  s_cb815c37db5e0a::t_3c44276239a7ad 72
+  s_cb815c37db5e0a::t_278baac50d1274 73
+  s_cb815c37db5e0a::t_144105f420b919 83
+  s_cb815c37db5e0a::t_79c632b30fa36c 74
+  s_cb815c37db5e0a::t_e696a03324d975 31
+  s_cb815c37db5e0a::t_ead6c571d1453a 87
+  s_cb815c37db5e0a::t_44646223549dbd 143-146
+  s_cb815c37db5e0a::t_5cd785c97df1f4 61
+  s_cb815c37db5e0a::t_26dad997616911 57
+  s_cb815c37db5e0a::t_3dd3f9f2bdd4b9 82
+  s_cb815c37db5e0a::t_ce230df0d98997 58
+  h_f374ed0b3ee0f5 23-24,26-29,38,44,78-80,90-95,125,136,147
+  s_cb815c37db5e0a::t_cbe068680e0170 62
+  s_cb815c37db5e0a::t_67c1557502f219 65
+ecs.php
+  h_f374ed0b3ee0f5 36-39
+src/Foundation/Rectors/AddSensitiveParameterAttributeRector.php
+  s_cb815c37db5e0a::t_a5c4adf9a666d0 54-56
+  s_cb815c37db5e0a::t_5d438e4a36132b 18
+  s_cb815c37db5e0a::t_16ec0406cd3f4d 57,62
+  s_cb815c37db5e0a::t_14658021ae47af 58-61
+  h_f374ed0b3ee0f5 52-53,77
+src/Foundation/Support/ComposerScripts.php
+  s_cb815c37db5e0a::t_74a15537b02aab 180
+  h_f374ed0b3ee0f5 181
+  s_cb815c37db5e0a::t_766dfde21bb8a9 175
+src/ServerChan/Authenticator.php
+  h_f374ed0b3ee0f5 31,42,50
+  s_cb815c37db5e0a::t_cc3c187101ba6a 28
+composer.json
+  s_cb815c37db5e0a::t_358bb766f940d0 269
+  s_cb815c37db5e0a::t_c5f69dcf2995c9 264
+  h_f374ed0b3ee0f5 92-97,99,102-103,112,117,121,125,127,130-131,138-141,240,245,247,252-253,305-310,316,381-387,454-455,503
+  s_cb815c37db5e0a::t_2f0448c1f865f7 470-473
+  s_cb815c37db5e0a::t_55eb396ac4fab7 477-478
+  s_cb815c37db5e0a::t_9099fa2cb3d779 313
+phpstan.neon.dist
+  s_cb815c37db5e0a::t_a490fba0454b24 218
+  s_cb815c37db5e0a::t_a4a83bab4ffbe8 225
+  s_cb815c37db5e0a::t_ac05ae39d4f207 219-222,224
+  h_f374ed0b3ee0f5 75-76,79-94,100-109,114-116,204,223
+  s_cb815c37db5e0a::t_3e047ed2737c2a 201
+.gitleaksignore
+  s_cb815c37db5e0a::t_6654c592f97f2d 2-13,22-23,32,35
+src/Foundation/Concerns/HasHttpClient.php
+  h_f374ed0b3ee0f5 48
+ecs-non-php.php
+  s_cb815c37db5e0a::t_e89f836326ef32 32
+  s_cb815c37db5e0a::t_3e3475a4c1330e 33
+  s_cb815c37db5e0a::t_90b9bd416fa987 7,12
+  h_f374ed0b3ee0f5 1-6,8-11,13-31,34-36
+vendor-bin/common/composer.json
+  h_f374ed0b3ee0f5 4
+.lintmdrc
+  h_f374ed0b3ee0f5 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "20c9cb122a4517d1b50c048b62df9b1b01ee814b",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_cb815c37db5e0a": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1796997351212",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
