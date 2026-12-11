@@ -1,0 +1,126 @@
+rector.dist.php
+  h_f374ed0b3ee0f5 56
+src/Foundation/Rectors/AddSensitiveParameterAttributeRector.php
+  h_f374ed0b3ee0f5 3
+src/Foundation/Rectors/HasHttpClientDocCommentRector.php
+  h_f374ed0b3ee0f5 3
+src/Foundation/Rectors/MessageRector.php
+  h_f374ed0b3ee0f5 3
+tests/AnPush/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/ArchTest.php
+  h_f374ed0b3ee0f5 10
+tests/Bark/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Chanify/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Datasets/Movies.php
+  h_f374ed0b3ee0f5 10
+tests/DingTalk/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Discord/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/Authenticators/AuthenticatorTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/Caches/FileCacheTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/Caches/MemoryCacheTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/Caches/NullCacheTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/Concerns/AsTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/Concerns/DeterminesStatusCodeTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/Concerns/HasHttpClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/Concerns/HasOptionsTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/Exceptions/RequestExceptionTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/MessageTest.php
+  h_f374ed0b3ee0f5 10
+tests/Foundation/ResponseTest.php
+  h_f374ed0b3ee0f5 10
+tests/Gitter/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/GoogleChat/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/IGot/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Lark/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Mattermost/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/MicrosoftTeams/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/NotifyX/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/NowPush/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Ntfy/AuthenticatorTest.php
+  h_f374ed0b3ee0f5 10
+tests/Ntfy/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Pest.php
+  h_f374ed0b3ee0f5 10
+tests/Push/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/PushBullet/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/PushDeer/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/PushMe/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/PushPlus/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Pushback/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Pushover/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/QQ/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/RocketChat/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/ServerChan/AuthenticatorTest.php
+  h_f374ed0b3ee0f5 10
+tests/ServerChan/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/ShowdocPush/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/SimplePush/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Slack/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Telegram/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/TestCase.php
+  h_f374ed0b3ee0f5 10
+tests/WPush/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/WeWork/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/XiZhi/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/YiFengChuanHua/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/ZohoCliq/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/ZohoCliqWebHook/ClientTest.php
+  h_f374ed0b3ee0f5 10
+tests/Zulip/ClientTest.php
+  h_f374ed0b3ee0f5 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "480194051c40bc0c63d00af9c66db7f2128c6e39",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  }
+}
