@@ -21,6 +21,7 @@ use Guanguans\Notify\Foundation\Rectors\HasHttpClientDocCommentRector;
 use Guanguans\Notify\Foundation\Rectors\MessageRector;
 use Guanguans\PhpCsFixerCustomFixers\Support\Utils;
 use Guanguans\RectorRules\Rector\Array_\SortListItemOfSameScalarTypeRector;
+use Guanguans\RectorRules\Rector\Class_\RemoveTraitUseRector;
 use Guanguans\RectorRules\Rector\ClassLike\RemoveAnnotationRector;
 use Guanguans\RectorRules\Rector\Scalar\ScalarValueToConstFetchOfResponseRector;
 use Guanguans\RectorRules\Rector\Scalar\ScalarValueToConstFetchRector;
@@ -35,8 +36,6 @@ use Rector\CodingStyle\Rector\ClassLike\NewlineBetweenClassLikeStmtsRector;
 use Rector\Config\RectorConfig;
 use Rector\Php71\Rector\FuncCall\RemoveExtraParametersRector;
 use Rector\PHPUnit\CodeQuality\Rector\Class_\PreferPHPUnitThisCallRector;
-use Rector\PostRector\Rector\NameImportingPostRector;
-use Rector\Removing\Rector\Class_\RemoveTraitUseRector;
 use Rector\Renaming\Rector\FuncCall\RenameFunctionRector;
 use Rector\Renaming\Rector\Name\RenameClassRector;
 use Rector\TypeDeclarationDocblocks\Rector\Property\MergePhpstanDocTagIntoNativeRector;
@@ -64,18 +63,15 @@ return RectorConfig::configure()
         MergePhpstanDocTagIntoNativeRector::class => [
             __DIR__.'/src/Foundation/Concerns/HasOptions.php',
         ],
-        // NameImportingPostRector::class => [
-        //     __DIR__.'/src/Foundation/Rectors/HasHttpClientDocCommentRector.php',
-        // ],
         RemoveAnnotationRector::class => [
             __DIR__.'/src/Foundation/Exceptions/RequestException.php',
         ],
         RemoveExtraParametersRector::class => [
             __DIR__.'/src/Foundation/Exceptions/RequestException.php',
         ],
-        // RemoveTraitUseRector::class => [
-        //     __DIR__.'/src/Foundation/Message.php',
-        // ],
+        RemoveTraitUseRector::class => [
+            __DIR__.'/src/Foundation/Message.php',
+        ],
         RenameClassRector::class => [
             __DIR__.'/src/Foundation/Rectors/HasHttpClientDocCommentRector.php',
             __DIR__.'/src/Foundation/Rectors/MessageRector.php',
@@ -94,11 +90,7 @@ return RectorConfig::configure()
             __DIR__.'/tests/Foundation/Concerns/HasOptionsTest.php',
         ],
         StringToClassConstantRector::class => [
-            __DIR__.'/benchmarks/',
-            __DIR__.'/composer-bump',
-            __DIR__.'/src/*/Messages/*.php',
-            __DIR__.'/src/Foundation/Support/Utils.php',
-            __DIR__.'/tests/',
+            __DIR__.'/src/ZohoCliq/Messages/AccessTokenMessage.php',
         ],
     ])
     ->withCache(__DIR__.'/.build/rector/')
@@ -136,7 +128,7 @@ return RectorConfig::configure()
         SetList::ALL,
     ])
     ->withRules([
-        // AddSensitiveParameterAttributeRector::class,
+        AddSensitiveParameterAttributeRector::class,
         HasHttpClientDocCommentRector::class,
         MessageRector::class,
     ])
@@ -144,7 +136,7 @@ return RectorConfig::configure()
         ScalarValueToConstFetchRector::class,
         RectorRulesUtils::configurationOfScalarValueToConstFetchRector()
     )
-    // ->withConfiguredRule(RemoveTraitUseRector::class, [AsJson::class, AsPost::class])
+    ->withConfiguredRule(RemoveTraitUseRector::class, [AsJson::class, AsPost::class])
     ->withConfiguredRule(
         RenameFunctionRector::class,
         collect(['base64_encode_file', 'tap', 'value'])
