@@ -187,6 +187,7 @@ parameters:
         - identifier: ergebnis.noParameterPassedByReference
         - identifier: ergebnis.noParameterWithNullableTypeDeclaration
         - identifier: ergebnis.noParameterWithNullDefaultValue
+        - identifier: ergebnis.noTernary
         - identifier: shipmonk.binaryOperationWithNull
         - identifier: shipmonk.checkedExceptionInCallable
         - identifier: shipmonk.checkedExceptionInYieldingMethod

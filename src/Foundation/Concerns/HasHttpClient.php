@@ -67,6 +67,7 @@ use function Guanguans\Notify\Foundation\Support\tap;
  * @method \Guanguans\Notify\Foundation\Client progress(callable $progress)
  * @method \Guanguans\Notify\Foundation\Client protocols(array<int|string, string> $protocols)
  * @method \Guanguans\Notify\Foundation\Client proxy(array|string $proxy)
+ * @method \Guanguans\Notify\Foundation\Client proxyTls(array{verify?: bool|string} $proxyTls)
  * @method \Guanguans\Notify\Foundation\Client query(array<int|string, mixed>|string $query)
  * @method \Guanguans\Notify\Foundation\Client readTimeout(float|int $readTimeout)
  * @method \Guanguans\Notify\Foundation\Client requestFactory(\Psr\Http\Message\RequestFactoryInterface $requestFactory)
