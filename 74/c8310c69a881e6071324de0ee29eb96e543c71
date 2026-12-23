@@ -1,0 +1,30 @@
+src/Foundation/Support/Utils.php
+  s_85f14525ce7922::t_ea123e5f339e8d 134
+  s_85f14525ce7922::t_4c35def23468d9 135
+src/Foundation/Support/Str.php
+  s_85f14525ce7922::t_bb3f0f31e6c992 163
+  h_f374ed0b3ee0f5 109
+  s_85f14525ce7922::t_848e89d7e4ca36 106-107,110-162
+  h_f374ed0b3ee0f5 108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "74c8310c69a881e6071324de0ee29eb96e543c71",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_85f14525ce7922": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1798025434306",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
