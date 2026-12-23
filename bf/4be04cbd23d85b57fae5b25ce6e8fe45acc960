@@ -1,0 +1,20 @@
+src/Foundation/Concerns/HasHttpClient.php
+  h_f374ed0b3ee0f5 70
+composer.json
+  h_f374ed0b3ee0f5 96-97,103,138
+src/ServerChan/README.md
+  h_f374ed0b3ee0f5 7,9-10
+phpstan.neon.dist
+  h_f374ed0b3ee0f5 190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bf4be04cbd23d85b57fae5b25ce6e8fe45acc960",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  }
+}
