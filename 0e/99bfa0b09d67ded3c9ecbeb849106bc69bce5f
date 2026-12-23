@@ -1,0 +1,43 @@
+src/Foundation/Support/Utils.php
+  s_85f14525ce7922::t_4c35def23468d9 135
+  s_85f14525ce7922::t_21baa9f0030e2c 134
+src/Foundation/Support/Str.php
+  s_85f14525ce7922::t_c0699164823004 130
+  s_85f14525ce7922::t_46646da3f9a119 134-136,138-140,153
+  s_85f14525ce7922::t_bb3f0f31e6c992 161
+  h_f374ed0b3ee0f5 108-109,125,131-133,137,141-152,154-159
+  s_85f14525ce7922::t_14f703f3b4a86d 163
+  s_85f14525ce7922::t_848e89d7e4ca36 106-107,110-124,126-129,160,162
+tests/Foundation/Support/StrTest.php
+  s_85f14525ce7922::t_854323e7e51b5a 28
+  s_85f14525ce7922::t_b0458b89667ec5 24
+  s_85f14525ce7922::t_e1a1d5c07ebb3f 44,53
+  s_85f14525ce7922::t_8d7e1d17fb3dd1 25
+  h_f374ed0b3ee0f5 6-20,32-40,45-52
+  s_85f14525ce7922::t_69d5bb7f2240d7 29-31,41-43
+  s_85f14525ce7922::t_de130ce3c8b1c8 3-5,21-23
+  s_85f14525ce7922::t_209301f74d6c51 1-2
+  s_85f14525ce7922::t_8a8737c8aaa4fe 26-27
+  s_85f14525ce7922::t_3f8c2fe32f3369 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0e99bfa0b09d67ded3c9ecbeb849106bc69bce5f",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_85f14525ce7922": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1798025434306",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
