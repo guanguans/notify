@@ -1,5 +1,6 @@
-# total 4 errors
+# total 5 errors
 
 includes:
     - new.static.neon
+    - shipmonk.comparingNonComparableTypes.neon
     - shipmonk.unsafeArrayKey.neon

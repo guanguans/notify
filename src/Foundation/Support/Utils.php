@@ -131,8 +131,8 @@ class Utils
             }
 
             if (
-                (($options & MULTIPART_TRY_OPEN_URL) && filter_var($contents, \FILTER_VALIDATE_URL))
-                || (($options & MULTIPART_TRY_OPEN_FILE) && is_file($contents))
+                (($options & MULTIPART_TRY_OPEN_URL) && filter_var($contents, \FILTER_VALIDATE_URL) && Str::isUrl($contents, ['http', 'https']))
+                || (($options & MULTIPART_TRY_OPEN_FILE) && is_file($contents) && file_exists($contents))
             ) {
                 return \GuzzleHttp\Psr7\Utils::tryFopen($contents, 'r');
             }
