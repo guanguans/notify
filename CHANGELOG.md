@@ -8,6 +8,12 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 
+<a name="5.3.2"></a>
+## [5.3.2] - 2026-12-23
+### 🐞 Bug Fixes
+- **support:** add Str::isUrl and tighten URL/file checks ([9c2b344](https://github.com/guanguans/notify/commit/9c2b344))
+
+
 <a name="5.3.1"></a>
 ## [5.3.1] - 2026-12-12
 ### ✨ Features
@@ -1665,7 +1671,8 @@ All notable changes to this project will be documented in this file.
 - Finish tests ([32e3c74](https://github.com/guanguans/notify/commit/32e3c74))
 
 
-[Unreleased]: https://github.com/guanguans/notify/compare/5.3.1...HEAD
+[Unreleased]: https://github.com/guanguans/notify/compare/5.3.2...HEAD
+[5.3.2]: https://github.com/guanguans/notify/compare/5.3.1...5.3.2
 [5.3.1]: https://github.com/guanguans/notify/compare/5.3.0...5.3.1
 [5.3.0]: https://github.com/guanguans/notify/compare/5.2.2...5.3.0
 [5.2.2]: https://github.com/guanguans/notify/compare/5.2.1...5.2.2
